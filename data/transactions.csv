@@ -1,1 +1,17 @@
+Transaction_ID,Customer_ID,Transaction_Date,City,Amount,Transaction_Type,Payment_Mode
+T001,C101,2026-01-05,Delhi,5000,Credit,UPI
+T002,C102,2026-01-08,Mumbai,3000,Debit,Card
+T003,C101,2026-01-12,Delhi,2000,Debit,UPI
+T004,C103,2026-01-15,Jaipur,7000,Credit,NetBanking
+T005,C104,2026-01-20,Lucknow,1500,Debit,UPI
+T006,C102,2026-02-02,Mumbai,4500,Credit,Card
+T007,C105,2026-02-06,Prayagraj,2500,Debit,UPI
+T008,C103,2026-02-10,Jaipur,8000,Credit,NetBanking
+T009,C101,2026-02-14,Delhi,3500,Debit,Card
+T010,C104,2026-02-19,Lucknow,6000,Credit,UPI
+T011,C105,2026-03-03,Prayagraj,4000,Credit,UPI
+T012,C102,2026-03-08,Mumbai,2000,Debit,Card
+T013,C103,2026-03-12,Jaipur,5500,Debit,UPI
+T014,C101,2026-03-17,Delhi,9000,Credit,NetBanking
+T015,C104,2026-03-22,Lucknow,3000,Debit,Card
 
